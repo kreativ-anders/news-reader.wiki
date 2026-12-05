@@ -10,6 +10,7 @@
   - Pirsch Analytics – site pages only, the app loads no analytics: `<script id="pianjs" … data-disable-query data-strip-anchor data-disable-outbound-links>` in every site page, `https://api.pirsch.io` in the nginx CSP, and `track.js` (site events, see *Site and i18n* in the README). Keep those attributes if you keep Pirsch.
   - The Stripe *pay what you want* link (`buy.stripe.com`, site footer + `final.support`).
   - `privacy.html` / `imprint.html` / `thanks.html` (legal texts of kreativ-anders; `privacy.*`, `imprint.*`, `thanks.*` in `i18n/*.json`).
+  - In the app: the legal line in *Settings* and on the first-run screen links `../privacy.html`, `../imprint.html` (in the app's language) and the provider – `settings.by` ("a project by kreativ-anders") in `app/i18n/*.json`. Point it at yourself or remove it; keep privacy and imprint reachable.
   - Domain references: `--site` of the build, `robots.txt` (sitemap URL), `llms.txt`, og:image / JSON-LD URLs in `index.html`, `NR_USER_AGENT`.
 
 After changing texts, names or the domain, rebuild the language pages and share images – see [Installation](Installation#update).
