@@ -6,7 +6,7 @@ You don't need your own server to use News: the app works with news-reader.app o
 
 ```
 app/            PWA – plain ES modules, IndexedDB, service worker (no build step)
-api/index.php   front controller → /api/collect · /api/article · /api/sync
+api/index.php   front controller → /api/collect · /api/article · /api/sync · /api/reset
 src/            resolver, parsers, http (SSRF-safe fetch), cache, readable, sync, ratelimit, gc, rules
 var/            cache/ · sync/ · rate/ – written by PHP, never served
 index.html …    project site (+ generated de/ fr/ it/ es/), docs/api/, i18n/
@@ -18,6 +18,7 @@ gherkin/        behaviour spec – descriptive features + executable/ (run by th
 | `/api/collect` | **Collector** – any website or feed URL → normalized JSON entries |
 | `/api/article` | Readable offline copies for the *Later* list |
 | `/api/sync` | End-to-end encrypted sync – no accounts, one encrypted blob per group of devices |
+| `/api/reset` | Lets the browser delete a damaged local storage of the app (*Reset this device* on the app's storage error screen) |
 
 ## Pages
 
